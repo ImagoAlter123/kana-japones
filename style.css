@@ -6,3 +6,19 @@
 .eliminate-control{margin:0 0 16px}.eliminate-control label{display:flex;align-items:flex-start;gap:11px;padding:13px 15px;border:1px solid #d8dfed;border-radius:11px;background:#fff;cursor:pointer}.eliminate-control input{width:18px;height:18px;margin:2px 0 0;accent-color:#315dd9;flex:none}.eliminate-control span{display:grid;gap:4px}.eliminate-control strong{font-size:14px;color:#243b70}.eliminate-control small{font-size:13px;line-height:1.5;color:#67728a}
 
 #original-modes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}#original-modes label>span{white-space:normal;text-align:center;flex-wrap:wrap;line-height:1.35}@media(max-width:600px){#original-modes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Meus erros */
+#errors-panel h2{margin:0 0 .4rem}
+.errors-toolbar{display:flex;gap:.6rem;flex-wrap:wrap;margin:1rem 0 .5rem}
+.errors-toolbar select,.errors-toolbar button{font:inherit;padding:.45rem .8rem;border-radius:8px;border:1px solid rgba(25,44,96,.25);background:#fff;color:#192c60;cursor:pointer}
+.errors-summary{font-size:.9rem;opacity:.75;margin:.3rem 0 1rem}
+.errors-empty{padding:1.5rem;text-align:center;opacity:.7;border:1px dashed rgba(25,44,96,.3);border-radius:12px}
+.errors-list{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.errors-list li{display:grid;grid-template-columns:3.2rem 1fr auto;align-items:center;gap:.9rem;padding:.7rem .9rem;border:1px solid rgba(25,44,96,.15);border-radius:12px;background:#fff}
+.err-char{font-size:2rem;text-align:center;line-height:1}
+.err-info{display:flex;flex-direction:column;gap:.15rem;min-width:0}
+.err-info small,.err-num small{font-size:.75rem;opacity:.65}
+.err-bar{height:5px;border-radius:3px;background:rgba(25,44,96,.1);overflow:hidden;margin-top:.25rem}
+.err-bar span{display:block;height:100%;background:#c0392b}
+.err-num{text-align:right;display:flex;flex-direction:column;font-size:.85rem}
+.err-num strong{font-size:1.2rem;color:#c0392b}
