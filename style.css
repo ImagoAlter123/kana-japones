@@ -22,3 +22,4 @@
 .err-bar span{display:block;height:100%;background:#c0392b}
 .err-num{text-align:right;display:flex;flex-direction:column;font-size:.85rem}
 .err-num strong{font-size:1.2rem;color:#c0392b}
+.kanji-reading{display:block;margin-top:.35rem;font-size:.95rem;opacity:.85}
